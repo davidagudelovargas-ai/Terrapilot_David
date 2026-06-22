@@ -1,6 +1,6 @@
 # TerraPilot - Agent and System Architecture
 
-This document explains your current TerraPilot tool in simple English. The level is close to B1. It is about your real project in `C:\agent_S&D`.
+This document explains your current TerraPilot tool in simple English. The level is close to B1. It does not depend on the root folder name; it is about the real app inside this repo.
 
 ## 1. What TerraPilot Does
 

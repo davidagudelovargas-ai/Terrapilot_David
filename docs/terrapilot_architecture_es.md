@@ -1,6 +1,6 @@
 # TerraPilot - Arquitectura y logica del agente
 
-Este documento explica como esta construida tu herramienta TerraPilot en el estado actual del proyecto `C:\agent_S&D`. No describe agentes en general; describe como funciona tu app real.
+Este documento explica como esta construida tu herramienta TerraPilot en el estado actual del proyecto. No depende del nombre de la carpeta raiz; describe como funciona la app real dentro de este repo.
 
 ## 1. Que hace TerraPilot
 
